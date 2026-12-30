@@ -1,4 +1,5 @@
 # piper-tts-ru-jarvis
+> 🤖 Этот проект на 100% сгенерирован с помощью ИИ. Простите меня. / 🤖 This project is 100% AI-generated. Forgive me.
 
 Обученный Piper-TTS на русском голосе джарвиса
 
